@@ -1,0 +1,394 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overland Edition - Built for the Journey Ahead</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2C3E2D',
+                        secondary: '#CC6600'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-bg {
+            background-image: url('https://readdy.ai/api/search-image?query=rugged%20off-road%20trailer%20positioned%20in%20dramatic%20mountain%20landscape%20during%20golden%20hour%2C%20adventure%20vehicle%20on%20remote%20wilderness%20trail%20with%20stunning%20natural%20backdrop%2C%20cinematic%20lighting%2C%20professional%20outdoor%20photography%20style%2C%20earthy%20tones%2C%20vast%20open%20terrain&width=1920&height=1080&seq=hero001&orientation=landscape');
+            background-size: cover;
+            background-position: center;
+        }
+        .video-overlay {
+            background: linear-gradient(135deg, rgba(44, 62, 45, 0.9) 0%, rgba(44, 62, 45, 0.7) 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" id="header">
+        <nav class="w-full px-6 py-4">
+            <div class="max-w-7xl mx-auto flex items-center justify-between">
+                <div class="text-2xl font-bold text-white">
+                    OVERLAND EDITION
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-white hover:text-secondary transition-colors font-medium">Home</a>
+                    <a href="#trailers" class="text-white hover:text-secondary transition-colors font-medium">Trailers</a>
+                    <a href="#specs" class="text-white hover:text-secondary transition-colors font-medium">Specs</a>
+                    <a href="#about" class="text-white hover:text-secondary transition-colors font-medium">About</a>
+                    <a href="#contact" class="text-white hover:text-secondary transition-colors font-medium">Contact</a>
+                </div>
+                <button class="md:hidden text-white w-8 h-8 flex items-center justify-center">
+                    <i class="ri-menu-line text-xl"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="relative min-h-screen hero-bg flex items-center">
+        <div class="absolute inset-0 bg-black bg-opacity-30"></div>
+        <div class="relative z-10 w-full px-6">
+            <div class="max-w-7xl mx-auto">
+                <div class="max-w-2xl">
+                    <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
+                        BUILT FOR THE<br>
+                        <span class="text-secondary">JOURNEY AHEAD</span>
+                    </h1>
+                    <p class="text-xl text-gray-200 mb-8 leading-relaxed">
+                        Discover the freedom of overlanding with trailers engineered for any adventure. From remote wilderness to weekend escapes, your journey starts here.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-secondary hover:bg-orange-700 text-white px-8 py-4 !rounded-button font-semibold text-lg transition-colors whitespace-nowrap">
+                            EXPLORE NOW
+                        </button>
+                        <button class="border-2 border-white text-white hover:bg-white hover:text-primary px-8 py-4 !rounded-button font-semibold text-lg transition-all whitespace-nowrap">
+                            WATCH VIDEO
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-primary">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-white mb-4">Experience the Adventure</h2>
+                <p class="text-gray-300 text-lg">See our trailers in action across diverse terrains</p>
+            </div>
+            <div class="relative max-w-4xl mx-auto">
+                <div class="aspect-video bg-black rounded-lg overflow-hidden">
+                    <iframe 
+                        src="https://player.vimeo.com/video/123456789?autoplay=0&loop=1&title=0&byline=0&portrait=0" 
+                        class="w-full h-full"
+                        frameborder="0" 
+                        allow="autoplay; fullscreen; picture-in-picture">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="trailers" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-primary mb-4">Built for Every Adventure</h2>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    Our trailers combine rugged durability with modern comfort, designed to handle whatever the trail throws at you.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 rounded-lg p-8 text-center hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="ri-hammer-line text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-primary mb-4">RUGGED CONSTRUCTION</h3>
+                    <p class="text-gray-600 mb-6">
+                        Built with military-grade materials and precision engineering for maximum durability in extreme conditions.
+                    </p>
+                    <button class="text-secondary font-semibold hover:underline">Learn More</button>
+                </div>
+                <div class="bg-gray-50 rounded-lg p-8 text-center hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="ri-flashlight-line text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-primary mb-4">OFF-GRID CAPABLE</h3>
+                    <p class="text-gray-600 mb-6">
+                        Complete self-sufficiency with solar power, water systems, and storage solutions for extended adventures.
+                    </p>
+                    <button class="text-secondary font-semibold hover:underline">Learn More</button>
+                </div>
+                <div class="bg-gray-50 rounded-lg p-8 text-center hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="ri-compass-3-line text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-primary mb-4">ADVENTURE READY</h3>
+                    <p class="text-gray-600 mb-6">
+                        Versatile design adapts to any terrain or weather condition, from desert heat to mountain snow.
+                    </p>
+                    <button class="text-secondary font-semibold hover:underline">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="specs" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-primary mb-4">Our Trailer Models</h2>
+                <p class="text-gray-600 text-lg">Choose the perfect companion for your next adventure</p>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="h-64 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=premium%20off-road%20camping%20trailer%20with%20modern%20design%2C%20sleek%20black%20and%20orange%20color%20scheme%2C%20professional%20product%20photography%2C%20studio%20lighting%2C%20clean%20white%20background%2C%20adventure%20equipment%20mounted%2C%20high-end%20outdoor%20gear&width=600&height=400&seq=trailer001&orientation=landscape')"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-primary mb-4">Expedition Pro</h3>
+                        <p class="text-gray-600 mb-6">
+                            Our flagship model designed for serious overlanders. Features premium amenities and maximum off-grid capability.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-6">
+                            <div>
+                                <span class="text-sm text-gray-500">Length</span>
+                                <p class="font-semibold">16 ft</p>
+                            </div>
+                            <div>
+                                <span class="text-sm text-gray-500">Weight</span>
+                                <p class="font-semibold">3,200 lbs</p>
+                            </div>
+                            <div>
+                                <span class="text-sm text-gray-500">Sleeps</span>
+                                <p class="font-semibold">4 people</p>
+                            </div>
+                            <div>
+                                <span class="text-sm text-gray-500">Water</span>
+                                <p class="font-semibold">40 gallons</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold text-secondary">$45,900</span>
+                            <button class="bg-primary hover:bg-green-800 text-white px-6 py-3 !rounded-button font-semibold transition-colors whitespace-nowrap">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="h-64 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=compact%20off-road%20camping%20trailer%2C%20lightweight%20design%2C%20modern%20outdoor%20adventure%20vehicle%2C%20professional%20product%20shot%2C%20clean%20background%2C%20rugged%20construction%2C%20adventure%20ready%20equipment%2C%20premium%20outdoor%20gear&width=600&height=400&seq=trailer002&orientation=landscape')"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-primary mb-4">Adventure Base</h3>
+                        <p class="text-gray-600 mb-6">
+                            Perfect for weekend warriors and new overlanders. Compact design with essential features for comfort and reliability.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-6">
+                            <div>
+                                <span class="text-sm text-gray-500">Length</span>
+                                <p class="font-semibold">12 ft</p>
+                            </div>
+                            <div>
+                                <span class="text-sm text-gray-500">Weight</span>
+                                <p class="font-semibold">2,400 lbs</p>
+                            </div>
+                            <div>
+                                <span class="text-sm text-gray-500">Sleeps</span>
+                                <p class="font-semibold">2 people</p>
+                            </div>
+                            <div>
+                                <span class="text-sm text-gray-500">Water</span>
+                                <p class="font-semibold">25 gallons</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold text-secondary">$32,500</span>
+                            <button class="bg-primary hover:bg-green-800 text-white px-6 py-3 !rounded-button font-semibold transition-colors whitespace-nowrap">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-primary mb-6">Our Story</h2>
+                    <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+                        Born from a passion for adventure and a commitment to quality, Overland Edition represents the pinnacle of off-road trailer design. We believe that the journey is just as important as the destination.
+                    </p>
+                    <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+                        In partnership with <a href="https://boxcanyontrailers.com" class="text-secondary hover:underline font-semibold">Box Canyon Trailers</a>, we've created a line of trailers that doesn't compromise on durability, comfort, or style. Every detail is engineered for the modern overlander.
+                    </p>
+                    <div class="grid grid-cols-3 gap-8">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-secondary mb-2">500+</div>
+                            <div class="text-sm text-gray-600">Trailers Built</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-secondary mb-2">15</div>
+                            <div class="text-sm text-gray-600">Years Experience</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-secondary mb-2">98%</div>
+                            <div class="text-sm text-gray-600">Customer Satisfaction</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-96 bg-cover bg-center rounded-lg" style="background-image: url('https://readdy.ai/api/search-image?query=professional%20team%20of%20outdoor%20adventure%20specialists%20working%20on%20trailer%20manufacturing%2C%20modern%20workshop%20environment%2C%20skilled%20craftsmen%20building%20premium%20camping%20trailers%2C%20industrial%20setting%20with%20high-quality%20tools%20and%20equipment&width=600&height=600&seq=team001&orientation=squarish')"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-primary">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-white mb-4">Ready to Start Your Adventure?</h2>
+                <p class="text-gray-300 text-lg mb-8">
+                    Get in touch with our team to learn more about our trailers and find the perfect match for your next journey.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-secondary hover:bg-orange-700 text-white px-8 py-4 !rounded-button font-semibold text-lg transition-colors whitespace-nowrap">
+                        Request Quote
+                    </button>
+                    <button class="border-2 border-white text-white hover:bg-white hover:text-primary px-8 py-4 !rounded-button font-semibold text-lg transition-all whitespace-nowrap">
+                        Schedule Visit
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">OVERLAND EDITION</h3>
+                    <p class="text-gray-400 mb-4">
+                        Building premium off-road trailers for the modern adventurer.
+                    </p>
+                    <div class="flex space-x-4">
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-facebook-fill text-gray-400 hover:text-white cursor-pointer transition-colors"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-instagram-line text-gray-400 hover:text-white cursor-pointer transition-colors"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-youtube-line text-gray-400 hover:text-white cursor-pointer transition-colors"></i>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Products</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Expedition Pro</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Adventure Base</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Custom Builds</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Accessories</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Owner's Manual</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Warranty</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Service Centers</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Parts & Service</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <div class="space-y-2 text-gray-400">
+                        <p>1-800-OVERLAND</p>
+                        <p>info@overlandedition.global</p>
+                        <p>Phoenix, Arizona</p>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Overland Edition. All rights reserved. | Manufactured by <a href="https://boxcanyontrailers.com" class="text-secondary hover:underline">Box Canyon Trailers</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script id="header-scroll">
+        document.addEventListener('DOMContentLoaded', function() {
+            const header = document.getElementById('header');
+            
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 100) {
+                    header.style.background = 'rgba(44, 62, 45, 0.95)';
+                    header.style.backdropFilter = 'blur(10px)';
+                } else {
+                    header.style.background = 'transparent';
+                    header.style.backdropFilter = 'none';
+                }
+            });
+        });
+    </script>
+
+    <script id="smooth-scroll">
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('a[href^="#"]');
+            
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    
+                    if (targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'y1CJ5PvBhO-Ur8kvnlr02w';
+    window.host = 'readdy.ai';
+</script>
+</body>
+</html>
